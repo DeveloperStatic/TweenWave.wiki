@@ -31,5 +31,5 @@ Quick Tween API: Spawn Tweens, which played immediately. without having to use R
 ## Installation Guide
 
 ```lua
-    print("Hello World!")
+print("Hello World!")
 ```
